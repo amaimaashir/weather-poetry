@@ -1,0 +1,24 @@
+env: load .env
+env: export EXPO_PUBLIC_WEATHER_API_KEY EXPO_PUBLIC_GEMINI_API_KEY
+Starting project at /app
+Starting Metro Bundler
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ node_modules/expo-router/node/render.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web node_modules/expo-router/entry.js ▓▓▓░░░░░░░░░░░░░ 23.2% (16/91)
+λ node_modules/expo-router/node/render.js ▓▓░░░░░░░░░░░░░░ 12.9% ( 87/242)
+Web node_modules/expo-router/entry.js ▓▓▓▓░░░░░░░░░░░░ 26.9% (106/209)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓░░░░░░░░░░ 40.5% (289/454)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 50.5% (271/392)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 78.2% (497/562)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 70.7% (465/553)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 88.7% (617/655)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.8% (812/813)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.5% (852/854)
+λ Bundled 17756ms node_modules/expo-router/node/render.js (854 modules)
+Web Bundled 18655ms node_modules/expo-router/entry.js (813 modules)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓░░░░░░░░ 50.8% (350/491)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 94.6% (781/803)
+Web Bundled 6405ms node_modules/expo-router/entry.js (814 modules)
+ LOG  [web] Logs will appear in the browser console
