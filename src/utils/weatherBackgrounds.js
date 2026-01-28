@@ -1,33 +1,33 @@
 /**
- * Get gradient colors based on weather condition
+ * Get background gradient classes based on weather condition
  * @param {string} weatherCondition - Weather condition text (e.g., 'Clear', 'Rain')
- * @returns {string[]} Array of hex color strings for gradient
+ * @returns {string} Tailwind CSS gradient classes
  */
-export const getWeatherGradient = (weatherCondition) => {
+export const getWeatherBackground = (weatherCondition) => {
   if (!weatherCondition) {
-    return ["#8B5CF6", "#EC4899", "#EF4444"];
+    return "bg-gradient-to-br from-purple-500 via-pink-500 to-red-500";
   }
 
   const condition = weatherCondition.toLowerCase();
 
   if (condition.includes("clear")) {
-    return ["#60A5FA", "#93C5FD", "#FDE68A"]; // Blue to Yellow
+    return "bg-gradient-to-br from-blue-400 via-blue-300 to-yellow-200";
   }
 
   if (condition.includes("clouds")) {
-    return ["#9CA3AF", "#D1D5DB", "#E5E7EB"]; // Gray tones
+    return "bg-gradient-to-br from-gray-400 via-gray-300 to-gray-200";
   }
 
   if (condition.includes("rain") || condition.includes("drizzle")) {
-    return ["#475569", "#64748B", "#60A5FA"]; // Dark to Blue
+    return "bg-gradient-to-br from-slate-700 via-slate-600 to-blue-400";
   }
 
   if (condition.includes("thunderstorm")) {
-    return ["#1F2937", "#7C3AED", "#374151"]; // Dark Purple
+    return "bg-gradient-to-br from-gray-900 via-purple-900 to-slate-800";
   }
 
   if (condition.includes("snow")) {
-    return ["#DBEAFE", "#FFFFFF", "#BFDBFE"]; // White/Blue
+    return "bg-gradient-to-br from-blue-100 via-white to-blue-50";
   }
 
   if (
@@ -36,9 +36,9 @@ export const getWeatherGradient = (weatherCondition) => {
     condition.includes("haze") ||
     condition.includes("smoke")
   ) {
-    return ["#D1D5DB", "#E5E7EB", "#F3F4F6"]; // Light Gray
+    return "bg-gradient-to-br from-gray-300 via-gray-200 to-slate-100";
   }
 
   // Default gradient
-  return ["#8B5CF6", "#EC4899", "#EF4444"]; // Purple to Red
+  return "bg-gradient-to-br from-purple-500 via-pink-500 to-red-500";
 };

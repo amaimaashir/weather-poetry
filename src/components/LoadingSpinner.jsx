@@ -1,8 +1,10 @@
+import { View, Text, ActivityIndicator } from "react-native";
+
 export default function LoadingSpinner({ message }) {
   return (
-    <div className="flex flex-col items-center gap-4">
-      <div className="w-16 h-16 border-4 border-white/30 border-t-white rounded-full animate-spin"></div>
-      <p className="text-white text-lg">{message}</p>
-    </div>
+    <View className="flex flex-col items-center gap-4">
+      <ActivityIndicator size="large" color="#ffffff" />
+      <Text className="text-white text-lg">{message}</Text>
+    </View>
   );
 }
